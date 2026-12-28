@@ -1,4 +1,5 @@
-# Python virtual environment
+# VS Code settings
+.vscode/# Python virtual environment
 .venv/
 
 # Python cache files
