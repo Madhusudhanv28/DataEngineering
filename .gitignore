@@ -1,15 +1,19 @@
-# VS Code settings
-.vscode/# Python virtual environment
+# Python virtual environment
 .venv/
 
-# Python cache files
+# VS Code settings
+.vscode/
+**/.vscode/
+
+# Python cache
 __pycache__/
 *.pyc
 
-# Jupyter checkpoint files
+# Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Environment variables and secrets
+# Environment variables
 .env
 
+# Syllabus folder
 Syallabus/
