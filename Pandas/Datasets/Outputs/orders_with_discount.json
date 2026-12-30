@@ -1,0 +1,34 @@
+[
+    {
+        "order_id":501,
+        "customer_id":1,
+        "amount":1200,
+        "status":"Delivered",
+        "Discount":120.0,
+        "Final Amount":1080.0
+    },
+    {
+        "order_id":502,
+        "customer_id":1,
+        "amount":450,
+        "status":"Pending",
+        "Discount":45.0,
+        "Final Amount":405.0
+    },
+    {
+        "order_id":503,
+        "customer_id":2,
+        "amount":3100,
+        "status":"Delivered",
+        "Discount":310.0,
+        "Final Amount":2790.0
+    },
+    {
+        "order_id":504,
+        "customer_id":99,
+        "amount":800,
+        "status":"Cancelled",
+        "Discount":80.0,
+        "Final Amount":720.0
+    }
+]

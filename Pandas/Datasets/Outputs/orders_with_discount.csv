@@ -1,0 +1,5 @@
+order_id,customer_id,amount,status,Discount,Final Amount
+501,1,1200,Delivered,120.0,1080.0
+502,1,450,Pending,45.0,405.0
+503,2,3100,Delivered,310.0,2790.0
+504,99,800,Cancelled,80.0,720.0
