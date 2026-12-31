@@ -454,3 +454,49 @@ This guide documents the environment setup and troubleshooting steps.
 - `df.show()` execution after applying the worker and network configuration
 
 **Setup note:** The named Jupyter kernel registration command is included above as the setup step; its successful execution should be confirmed separately if needed.
+
+### JAVA_HOME Configuration
+
+JAVA_HOME is permanently configured at the Windows Machine level.
+
+Java installation:
+C:\Program Files\Microsoft\jdk-17.0.21.103-hotspot\
+
+This means Java remains accessible after closing the terminal
+or restarting the computer. We do not need to configure
+JAVA_HOME manually every time.
+
+### Verifying Java Environment Variables
+
+We used these four PowerShell commands to verify our Java configuration:
+
+**1. Check Java version**
+```powershell
+java -version
+```
+Checks the installed Java version and confirms Java is accessible.
+
+**2. Check current terminal path**
+```powershell
+$env:JAVA_HOME
+```
+Displays the Java path available in the current terminal.
+
+**3. Check permanent Machine-level setting**
+```powershell
+[Environment]::GetEnvironmentVariable("JAVA_HOME", "Machine")
+```
+Checks whether `JAVA_HOME` is permanently configured for all Windows users.
+
+**4. Check permanent User-level setting**
+```powershell
+[Environment]::GetEnvironmentVariable("JAVA_HOME", "User")
+```
+Checks whether `JAVA_HOME` is configured for the current Windows user.
+
+**Java installation path:**
+```text
+C:\Program Files\Microsoft\jdk-17.0.21.103-hotspot\
+```
+
+**Our result:** The current terminal and Machine-level checks returned the same path, confirming that `JAVA_HOME` is permanently configured at the Windows Machine level.
